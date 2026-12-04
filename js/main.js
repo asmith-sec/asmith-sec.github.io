@@ -719,11 +719,17 @@
   // so the tab icon always matches the current palette. Skips itself if a
   // real icon file is ever added to the <head> later.
   (function svgFavicon() {
-    if (document.querySelector('link[rel~="icon"]')) return; // respect a real favicon
-    const link = document.createElement('link');
-    link.rel = 'icon';
-    link.type = 'image/svg+xml';
-    document.head.appendChild(link);
+    // v29: the pages now ship a static SVG icon marked data-retint (so crawlers,
+    // link unfurlers and no-JS visitors get it too); re-tint that one in place.
+    // Any other authored icon is still respected and left alone.
+    let link = document.querySelector('link[rel~="icon"][data-retint]');
+    if (!link) {
+      if (document.querySelector('link[rel~="icon"]')) return; // respect a real favicon
+      link = document.createElement('link');
+      link.rel = 'icon';
+      link.type = 'image/svg+xml';
+      document.head.appendChild(link);
+    }
 
     function cssVar(name, fallback) {
       const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
