@@ -1835,3 +1835,10 @@ main p a:not([class]):hover { text-decoration-thickness: 2px; }
     border-inline: 1px solid var(--color-border);
   }
 }
+
+/* v29: centred blocks. Base style.css caps every <p> at 68ch, so a paragraph inside
+   an inline text-align:center wrapper (home "// open to opportunities" eyebrow, the
+   Projects "continuously updated" note) sat in a left-pinned box and read ~110-170px
+   off-centre on desktop. Centre the box itself as well as its text. */
+[style*="text-align: center"] > p,
+[style*="text-align:center"] > p { margin-inline: auto; }
