@@ -1842,3 +1842,15 @@ main p a:not([class]):hover { text-decoration-thickness: 2px; }
    off-centre on desktop. Centre the box itself as well as its text. */
 [style*="text-align: center"] > p,
 [style*="text-align:center"] > p { margin-inline: auto; }
+
+/* v30: Projects "Key Findings" rows. The severity chips (HIGH / CRIT / MED) sized
+   to their text and stretched to the row height, so a 2-line finding got a tall
+   chip and the MED row's text started ~6px left of the others. Give every chip the
+   same width and keep it pinned to the first line of text. */
+li > .severity-badge {
+  flex: 0 0 auto;
+  min-width: 4.4em;
+  justify-content: center;
+  align-self: flex-start;
+  margin-top: 0.15em;
+}
