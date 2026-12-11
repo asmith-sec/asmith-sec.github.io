@@ -769,9 +769,13 @@
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'cmdk-hint';
-    btn.setAttribute('aria-label', 'Open command menu (' + (isMac ? 'Command' : 'Control') + ' + K)');
+    // Accessible name starts with the visible keys (WCAG 2.5.3 Label in Name),
+    // so a voice-control user can say "click Ctrl K".
+    btn.setAttribute('aria-label', (isMac ? '⌘ K' : 'Ctrl K') + ': open command menu');
     btn.title = 'Command menu (' + (isMac ? '⌘' : 'Ctrl') + '+K)';
-    btn.innerHTML = '<kbd>' + (isMac ? '⌘' : 'Ctrl') + '</kbd><kbd>K</kbd>';
+    // The space between the keys is not rendered (flex container) but makes the
+    // text read "Ctrl K", matching the accessible name.
+    btn.innerHTML = '<kbd>' + (isMac ? '⌘' : 'Ctrl') + '</kbd> <kbd>K</kbd>';
     btn.addEventListener('click', function () {
       try {
         // Reuse the palette's own shortcut handler — no duplicated logic.
@@ -1403,7 +1407,8 @@
       '<line x1="16" y1="10" x2="19.5" y2="10"/>' +
       '<line x1="16" y1="14" x2="19.5" y2="14"/></svg>';
     btn.appendChild(document.createTextNode('Save Contact Card (.vcf)'));
-    btn.setAttribute('aria-label', 'Download Anthony Smith contact card as a .vcf file');
+    // Name starts with the visible label (WCAG 2.5.3) so "click Save Contact Card" works.
+    btn.setAttribute('aria-label', 'Save Contact Card (.vcf): Anthony Smith');
     btn.addEventListener('click', download);
     resumeBtn.parentNode.insertBefore(btn, resumeBtn.nextSibling);
   })();
