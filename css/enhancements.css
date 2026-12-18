@@ -1854,3 +1854,24 @@ li > .severity-badge {
   align-self: flex-start;
   margin-top: 0.15em;
 }
+
+/* v31: keep a short phrase on one line (home CTA "hands-on", so text-wrap: balance
+   never splits it at the hyphen on phones). */
+.nowrap { white-space: nowrap; }
+
+/* v31: native UI follows the site theme. Without color-scheme the browser drew
+   light scrollbars (page, Scripts snippets, Ctrl+K results), form controls and
+   autofill on the dark theme. */
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root:not([data-theme]) { color-scheme: light dark; }
+@media print { :root[data-theme] { color-scheme: light; } }
+
+/* v31: Scripts snippets are keyboard-scrollable when they overflow (main.js adds
+   the tab stop); show the focus ring just inside the box. */
+.script-card__snippet:focus-visible { outline-offset: 2px; }
+
+/* v31: the contact cards (<a class="contact-link">) set no text colour, so the
+   LinkedIn card's "opens in new tab" arrow drew in the browser's default link
+   blue (#0000ee, near-invisible on the dark card). Use the site accent. */
+.contact-link .ext-icon { color: var(--color-primary); }
