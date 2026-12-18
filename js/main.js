@@ -321,6 +321,31 @@
     });
   })();
 
+  // -- v31: keyboard-scrollable snippets (WCAG 2.1.1) ---------------
+  // On narrow screens the Scripts-page snippets scroll sideways, but a keyboard
+  // user could never reach the hidden part. Each snippet becomes a labelled
+  // region, and gets a tab stop only while it actually overflows.
+  (function scrollableSnippets() {
+    const snippets = document.querySelectorAll('.script-card__snippet');
+    if (!snippets.length) return;
+    snippets.forEach(function (el) {
+      const card = el.closest('.script-card');
+      const name = card && card.querySelector('.script-card__name');
+      el.setAttribute('role', 'region');
+      el.setAttribute('aria-label', 'Usage example' + (name ? ': ' + name.textContent.trim() : ''));
+    });
+    function update() {
+      snippets.forEach(function (el) {
+        if (el.scrollWidth > el.clientWidth + 1) el.setAttribute('tabindex', '0');
+        else el.removeAttribute('tabindex');
+      });
+    }
+    update();
+    let t;
+    window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(update, 150); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+  })();
+
   // -- A11y: skip-to-content link ------------------------------
   (function skipLink() {
     const target = document.querySelector('main') ||
