@@ -1875,3 +1875,9 @@ li > .severity-badge {
    LinkedIn card's "opens in new tab" arrow drew in the browser's default link
    blue (#0000ee, near-invisible on the dark card). Use the site accent. */
 .contact-link .ext-icon { color: var(--color-primary); }
+
+/* v32: "Planned" certification cards. They were dimmed with inline opacity:0.7,
+   which dropped their text to ~3.2:1 (axe: 12 contrast issues). Now the text keeps
+   full AA contrast and "planned" is shown by a dashed outline and a softer icon. */
+.cert-card--planned { border-style: dashed; }
+.cert-card--planned .cert-card__top > div:first-child svg { opacity: 0.65; }
