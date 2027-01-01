@@ -2,369 +2,272 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anthony Smith — Security Engineer</title>
-<meta name="description" content="Security portfolio of Anthony Smith — packet analysis, vulnerability assessment, Python security tools, and remediation documentation.">
-<meta property="og:title" content="Anthony Smith — Security Portfolio">
-<meta property="og:description" content="Packet analysis, vulnerability assessment, Python security scripting, and remediation documentation.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Anthony Smith, Systems Engineer | ACAS, STIG, RMF</title>
+<meta name="description" content="Systems Engineer in the Philadelphia area with an active Secret clearance. Patching, ACAS scans, DISA STIG assessments, POA&amp;Ms and RMF support, plus Python tools for continuous monitoring.">
+<link rel="canonical" href="https://asmith-sec.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Anthony Smith — Security Portfolio">
+<meta property="og:site_name" content="Anthony Smith, Systems Engineer">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Anthony Smith, Systems Engineer | ACAS, STIG, RMF">
+<meta property="og:description" content="Systems Engineer in the Philadelphia area with an active Secret clearance. Patching, ACAS scans, DISA STIG assessments, POA&amp;Ms and RMF support, plus Python tools for continuous monitoring.">
 <meta property="og:url" content="https://asmith-sec.github.io/">
 <meta property="og:image" content="https://asmith-sec.github.io/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Anthony Smith — Security Engineer. Packet analysis, vulnerability assessment, Python tooling. US Secret Clearance.">
+<meta property="og:image:alt" content="Anthony Smith, Systems Engineer. Vulnerability management, STIG compliance, RMF. Active Secret clearance, Security+ CE, PMP.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Anthony Smith — Security Portfolio">
-<meta name="twitter:description" content="Packet analysis, vulnerability assessment, Python security scripting, and remediation documentation.">
-<meta name="twitter:image" content="https://asmith-sec.github.io/assets/og-card.png">
-<link rel="canonical" href="https://asmith-sec.github.io/">
+<meta name="theme-color" content="#0d1117">
+<script src="js/theme.js"></script>
+<link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/enhancements.css">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" data-retint>
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<script>(function(){var t;try{t=localStorage.getItem("portfolio-theme")}catch(e){}document.documentElement.setAttribute("data-theme",t||(window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"))})();</script>
-<noscript><style>.fade-in{opacity:1!important;transform:none!important}</style></noscript>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://asmith-sec.github.io/", "dateModified": "2027-01-01", "mainEntity": {"@type": "Person", "name": "Anthony Smith", "jobTitle": "Systems Engineer", "url": "https://asmith-sec.github.io/", "image": "https://asmith-sec.github.io/assets/profile.jpg", "email": "mailto:alspsu@gmail.com", "address": {"@type": "PostalAddress", "addressRegion": "NJ", "addressCountry": "US"}, "worksFor": {"@type": "Organization", "name": "Data Intelligence, LLC"}, "sameAs": ["https://www.linkedin.com/in/anthony-smith-6a453a89", "https://github.com/asmith-sec"], "knowsAbout": ["Vulnerability management", "ACAS", "Tenable Nessus", "DISA STIG compliance", "Risk Management Framework", "NIST SP 800-53", "eMASS", "POA&M", "Continuous monitoring", "Windows patching and imaging", "PowerShell", "Python"], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "CompTIA Security+ CE"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Project Management Professional (PMP)"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "CompTIA Secure Infrastructure Specialist (CSIS)"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "CompTIA Network+"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "CompTIA A+"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certified Associate in Project Management (CAPM)"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "ITIL 4 Foundation"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Lean Six Sigma Green Belt"}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "LPI Linux Essentials"}]}}</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
-<!-- ── Navigation ─────────────────────────────────────────── -->
-<nav class="nav" id="main-nav">
+<header class="nav" id="main-nav">
 <div class="container">
 <div class="nav__inner">
-<a href="index.html" class="nav__logo" aria-label="Anthony Smith home">
-<!-- Custom SVG logo: circuit-shield mark -->
-<svg class="nav__logo-svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-<path d="M16 2L4 7v9c0 6.627 5.099 11.995 12 13 6.901-1.005 12-6.373 12-13V7L16 2z" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.3"/>
-<path d="M16 4L6 8.5v7.5c0 5.523 4.25 9.996 10 10.995 5.75-.999 10-5.472 10-10.995V8.5L16 4z" fill="var(--color-primary)" opacity="0.12"/>
-<path d="M16 4L6 8.5v7.5c0 5.523 4.25 9.996 10 10.995 5.75-.999 10-5.472 10-10.995V8.5L16 4z" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/>
-<circle cx="16" cy="16" r="2.5" fill="var(--color-primary)"/>
-<path d="M16 10v3.5M16 18.5V22M10 16h3.5M18.5 16H22" stroke="var(--color-primary)" stroke-width="1.5" stroke-linecap="round"/>
-</svg>
-<span class="nav__logo-text">anthony<span>.</span>smith</span>
+<a href="index.html" class="nav__logo" aria-label="anthony.smith, home">
+<svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M16 4L6 8.5V16c0 5.523 4.25 9.996 10 10.995C21.75 25.996 26 21.523 26 16V8.5L16 4z" fill="currentColor" fill-opacity="0.12"/><circle cx="16" cy="16" r="2.5" fill="currentColor" stroke="none"/><path d="M16 10v3.5M16 18.5V22M10 16h3.5M18.5 16H22"/></svg>
+<span>anthony<b>.</b>smith</span>
 </a>
-
-<ul class="nav__links" role="list">
+<nav aria-label="Main">
+<ul class="nav__links">
 <li><a href="index.html" aria-current="page">Home</a></li>
 <li><a href="pages/projects.html">Projects</a></li>
 <li><a href="pages/scripts.html">Scripts</a></li>
 <li><a href="pages/certifications.html">Certs</a></li>
 <li><a href="pages/contact.html">Contact</a></li>
 </ul>
-
+</nav>
 <div class="nav__actions">
-<button class="btn-ghost" data-theme-toggle aria-label="Toggle dark mode">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-</svg>
-</button>
-<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener" class="btn btn--primary">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-Resume
-</a>
+<button type="button" class="btn-ghost" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener" class="btn btn--primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Resume</a>
 </div>
-
-<button class="nav__hamburger" id="nav-hamburger" aria-label="Open navigation" aria-expanded="false">
-<span></span><span></span><span></span>
-</button>
+<button type="button" class="nav__hamburger" id="nav-hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-mobile"><span></span><span></span><span></span></button>
 </div>
-
-<nav class="nav__mobile" id="nav-mobile" aria-label="Mobile navigation">
-<a href="index.html">Home</a>
+<nav class="nav__mobile" id="nav-mobile" aria-label="Mobile">
+<a href="index.html" aria-current="page">Home</a>
 <a href="pages/projects.html">Projects</a>
 <a href="pages/scripts.html">Scripts</a>
 <a href="pages/certifications.html">Certifications</a>
 <a href="pages/contact.html">Contact</a>
-<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener" style="color:var(--color-primary);">Download Resume</a>
+<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener" class="nav__mobile-resume">Resume (PDF)</a>
+<button type="button" data-theme-toggle data-text>Light mode</button>
 </nav>
 </div>
-</nav>
+</header>
 
-<!-- ── Hero ───────────────────────────────────────────────── -->
-<section class="hero hero--credential">
+<main id="main-content" tabindex="-1">
+
+<section class="hero" aria-label="Introduction">
 <div class="container">
 
-<div class="badge fade-in">
-<div class="badge-photo">
-<img src="assets/profile.jpg" alt="Anthony Smith" width="400" height="400" fetchpriority="high" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-<svg style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-</div>
+<div class="badge">
+<div class="badge-photo"><img src="assets/profile.jpg" alt="Anthony Smith" width="400" height="400" fetchpriority="high"></div>
 <div class="badge-main">
 <p class="badge-eyebrow">Security Profile</p>
 <h1>Anthony Smith</h1>
-<p class="badge-role">Security Engineer · Packet Analysis / Vulnerability Assessment / Python Tooling</p>
-<div class="badge-meta">
-<div><b>Active</b>Status</div>
-<div><b>Secret</b>Clearance</div>
-<div><b>Philadelphia / NJ</b>Location</div>
-<div><b>RMF / ACAS</b>Framework</div>
-</div>
+<p class="badge-role"><strong>Systems Engineer</strong> · Vulnerability Management / <span class="nowrap">STIG Compliance</span> / RMF</p>
+<dl class="badge-meta">
+<div><dt>Clearance</dt><dd>Secret, active</dd></div>
+<div><dt>DoD 8140</dt><dd>Security+ CE</dd></div>
+<div><dt>Location</dt><dd>Philadelphia / NJ</dd></div>
+</dl>
 </div>
 <div class="badge-side">
-<a href="https://www.linkedin.com/in/anthony-smith-6a453a89" target="_blank" rel="noopener"><span>LinkedIn</span><span class="dot"></span></a>
-<a href="https://github.com/asmith-sec" target="_blank" rel="noopener"><span>GitHub</span><span class="dot"></span></a>
-<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener"><span>Resume</span><span class="dot"></span></a>
+<a href="https://www.linkedin.com/in/anthony-smith-6a453a89">LinkedIn</a>
+<a href="https://github.com/asmith-sec">GitHub</a>
+<a href="assets/Anthony-Smith-Resume.pdf" target="_blank" rel="noopener">Resume</a>
 </div>
 </div>
 
-<p class="hero__subtitle fade-in" style="margin-top: var(--space-10); transition-delay: 0.1s;">
-10+ years in IT and systems administration, now focused on cybersecurity —
-packet analysis, vulnerability assessment, Python security tooling,
-and remediation documentation. US Secret Clearance.
-</p>
+<p class="hero__subtitle">Seven years keeping DoD systems patched, scanned and documented: image builds, ACAS scans, DISA STIG assessments, POA&amp;Ms and RMF support.</p>
 
-<div class="hero__cta fade-in" style="transition-delay: 0.15s;">
-<a href="pages/projects.html" class="btn btn--primary">
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 3h6l3 3h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
-View Projects
-</a>
-<a href="pages/contact.html" class="btn btn--outline">
-Get in Touch
-</a>
+<div class="btn-row">
+<a href="pages/projects.html" class="btn btn--primary"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h4l3 3h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>See the projects</a>
+<a href="pages/contact.html" class="btn btn--outline">Get in touch</a>
 </div>
 
-<div class="cred-cards fade-in" style="transition-delay: 0.2s;">
-<div class="cred-card"><span class="num">10+</span><span class="lbl">Years IT / Admin</span></div>
-<div class="cred-card"><span class="num">05</span><span class="lbl">Security Scripts</span></div>
-<div class="cred-card"><span class="num">Secret</span><span class="lbl">Clearance — Active</span></div>
-<div class="cred-card"><span class="num">RMF</span><span class="lbl">ACAS / DoD</span></div>
-</div>
+<dl class="cred-cards">
+<div class="cred-card"><dt>Supporting DoD systems</dt><dd>7 yrs</dd></div>
+<div class="cred-card"><dt>Certifications earned</dt><dd>9</dd></div>
+<div class="cred-card"><dt>Clearance, active</dt><dd>Secret</dd></div>
+<div class="cred-card"><dt>ACAS · STIG · eMASS</dt><dd>RMF</dd></div>
+</dl>
 
 </div>
 </section>
 
-<!-- ── About ──────────────────────────────────────────────── -->
-<section class="section" style="background: var(--color-surface);">
-<div class="container">
-<div class="two-col">
-<div class="fade-in">
+<section class="section section--alt" aria-labelledby="about">
+<div class="container two-col">
+
+<div class="about fade-in">
 <div class="section-header">
-<p class="section-header__label">// about me</p>
-<h2 class="section-header__title">From Sysadmin<br>to Security</h2>
+<p class="label">// about me</p>
+<h2 class="section-header__title" id="about" data-linkable data-name="About">From Sysadmin to Systems Engineer</h2>
 </div>
-<p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: var(--space-5);">
-Over 10 years in IT infrastructure — from desktop support at Lincoln Financial Group
-to systems administration at EHS Technologies supporting DoD compliance — gave me a deep
-foundation in how networks, hardware, and software fit together. Now I'm applying that
-operational knowledge directly to security.
-</p>
-<p style="color: var(--color-text-muted); line-height: 1.8; margin-bottom: var(--space-5);">
-At EHS Technologies, I support Risk Management Framework (RMF) processes, conduct
-vulnerability assessments with ACAS/Nessus, and produce Security Assessment Reports (SARs)
-for DoD enterprise systems. I hold a US Government Secret Clearance and am completing my
-B.S. in Information Sciences and Technology at Penn State (Minor: Security &amp; Risk Analysis).
-</p>
-<p style="color: var(--color-text-muted); line-height: 1.8;">
-I hold CompTIA Security+, Network+, and the Secure Infrastructure Specialist (CSIS)
-designation, and I'm actively working toward additional certifications in cloud and
-offensive security.
-</p>
-<div style="margin-top: var(--space-8);">
-<a href="pages/contact.html" class="btn btn--outline">Contact Me</a>
+<p>I'm a Systems Engineer at Data Intelligence, LLC in Philadelphia. I patch systems and baseline images on a monthly cycle, QA test each build, run ACAS scans and update POA&amp;Ms with what they find.</p>
+<p>Before that I was a Systems Administrator at EHS Technologies for almost seven years, supporting Windows 10 and 11 on a Navy RDT&amp;E network. I remediated systems after patch rollouts, ran ACAS scans, and assessed systems against DISA STIGs with Evaluate-STIG.</p>
+<p>I hold Security+ CE and the PMP, and I'm studying for ISC2's CGRC. I also build Python tools that take manual work out of continuous monitoring. Three of them are below.</p>
+<a href="pages/contact.html" class="btn btn--outline">Contact me</a>
+</div>
+
+<div class="facts fade-in">
+<div class="card fact">
+<h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>Current role</h3>
+<p><strong>Systems Engineer</strong>, Data Intelligence, LLC, Philadelphia. Patching, image builds, ACAS scans, POA&amp;Ms and RMF support.</p>
+</div>
+<div class="card fact">
+<h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Clearance</h3>
+<p>US Government <strong>Secret</strong>, active</p>
+</div>
+<div class="card fact">
+<h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 12.9L17 22l-5-3-5 3 1.5-9.1"/></svg>Certifications</h3>
+<p><strong>Security+ CE</strong> · <strong>PMP</strong> · CSIS · Network+ · A+ · CAPM · ITIL 4 Foundation · Lean Six Sigma Green Belt · Linux Essentials</p>
+<p>Studying: <strong>CGRC</strong> (ISC2)</p>
+</div>
+<div class="card fact">
+<h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Education</h3>
+<p><strong>Cybersecurity &amp; Information Assurance</strong><br>Western Governors University</p>
+<p><strong>Information Sciences &amp; Technology</strong><br>Penn State Abington</p>
 </div>
 </div>
 
-<!-- Quick facts -->
-<div class="fade-in" style="transition-delay: 0.1s;">
-<div style="display: flex; flex-direction: column; gap: var(--space-4);">
-
-<div class="card" style="padding: var(--space-5);">
-<div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-3);">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-<span class="font-mono" style="font-size: var(--text-sm); font-weight: 700;">Current Role</span>
-</div>
-<p style="color: var(--color-text-muted); font-size: var(--text-sm);">System Administrator / Asset Manager at <strong style="color: var(--color-text);">EHS Technologies</strong>, Philadelphia PA — supporting DoD RMF, ACAS vulnerability assessments, and SARs.</p>
-</div>
-
-<div class="card" style="padding: var(--space-5);">
-<div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-3);">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-<span class="font-mono" style="font-size: var(--text-sm); font-weight: 700;">Education</span>
-</div>
-<p style="color: var(--color-text-muted); font-size: var(--text-sm);"><strong style="color: var(--color-text);">B.S. Information Sciences &amp; Technology</strong><br>Penn State Abington — Minor: Security &amp; Risk Analysis</p>
-</div>
-
-<div class="card" style="padding: var(--space-5);">
-<div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-3);">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-<span class="font-mono" style="font-size: var(--text-sm); font-weight: 700;">Clearance</span>
-</div>
-<p style="color: var(--color-text-muted); font-size: var(--text-sm);">US Government <strong style="color: var(--color-text);">Secret Clearance</strong> — active</p>
-</div>
-
-<div class="card" style="padding: var(--space-5);">
-<div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-3);">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
-<span class="font-mono" style="font-size: var(--text-sm); font-weight: 700;">Certifications</span>
-</div>
-<p style="color: var(--color-text-muted); font-size: var(--text-sm);">CompTIA <strong style="color: var(--color-text);">Security+</strong> · Network+ · CSIS &nbsp;|&nbsp; PMP · Lean Six Sigma Green Belt</p>
-</div>
-
-</div>
-</div>
-</div>
 </div>
 </section>
 
-<!-- ── Skills Matrix ──────────────────────────────────────── -->
-<section class="section">
+<section class="section" aria-labelledby="toolkit">
 <div class="container">
-<div class="section-header fade-in">
-<p class="section-header__label">// technical skills</p>
-<h2 class="section-header__title">Toolkit</h2>
+<div class="section-header">
+<p class="label">// technical skills</p>
+<h2 class="section-header__title" id="toolkit" data-linkable>Toolkit</h2>
 </div>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-4);">
-
-<!-- Security -->
-<div class="fade-in">
-<p class="font-mono" style="font-size: var(--text-xs); color: var(--color-primary); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-3);">Security</p>
-<div style="display: flex; flex-direction: column; gap: var(--space-2);">
-<div class="skill-item"><div class="skill-item__dot"></div>Tenable Nessus / ACAS</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Wireshark / Packet Analysis</div>
-<div class="skill-item"><div class="skill-item__dot"></div>RMF / NIST Frameworks</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Vulnerability Assessment</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Security Assessment Reports</div>
-<div class="skill-item"><div class="skill-item__dot"></div>EMASS / eMASS Compliance</div>
-</div>
-</div>
-
-<!-- Systems -->
-<div class="fade-in" style="transition-delay: 0.05s;">
-<p class="font-mono" style="font-size: var(--text-xs); color: var(--color-primary); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-3);">Systems</p>
-<div style="display: flex; flex-direction: column; gap: var(--space-2);">
-<div class="skill-item"><div class="skill-item__dot"></div>Windows Server / Active Directory</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Linux (RHEL / Ubuntu)</div>
-<div class="skill-item"><div class="skill-item__dot"></div>ServiceNow / ITSM</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Hardware / Software Integration</div>
-<div class="skill-item"><div class="skill-item__dot"></div>IV&amp;V Validation</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Asset Management</div>
-</div>
-</div>
-
-<!-- Development -->
-<div class="fade-in" style="transition-delay: 0.1s;">
-<p class="font-mono" style="font-size: var(--text-xs); color: var(--color-primary); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-3);">Development</p>
-<div style="display: flex; flex-direction: column; gap: var(--space-2);">
-<div class="skill-item"><div class="skill-item__dot"></div>Python (scripting & automation)</div>
-<div class="skill-item"><div class="skill-item__dot"></div>SQL</div>
-<div class="skill-item"><div class="skill-item__dot"></div>PowerShell / Bash</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Git / GitHub</div>
-<div class="skill-item"><div class="skill-item__dot"></div>CSV / log parsing</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Scapy / socket programming</div>
-</div>
-</div>
-
-<!-- Management -->
-<div class="fade-in" style="transition-delay: 0.15s;">
-<p class="font-mono" style="font-size: var(--text-xs); color: var(--color-primary); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-3);">Management</p>
-<div style="display: flex; flex-direction: column; gap: var(--space-2);">
-<div class="skill-item"><div class="skill-item__dot"></div>Project Management (PMP)</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Lean Six Sigma Green Belt</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Supply Chain / Logistics</div>
-<div class="skill-item"><div class="skill-item__dot"></div>ERP Systems</div>
-<div class="skill-item"><div class="skill-item__dot"></div>DoD Access Control</div>
-<div class="skill-item"><div class="skill-item__dot"></div>Cross-functional Leadership</div>
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- ── Featured Projects preview ──────────────────────────── -->
-<section class="section" style="background: var(--color-surface);">
-<div class="container">
-<div class="section-header fade-in" style="display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4);">
+<div class="toolkit fade-in">
 <div>
-<p class="section-header__label">// case studies</p>
-<h2 class="section-header__title">Featured Projects</h2>
+<h3>Scans and STIGs</h3>
+<ul>
+<li>ACAS / Nessus</li>
+<li>DISA STIGs</li>
+<li>Evaluate-STIG</li>
+<li>SCC</li>
+<li>STIG Viewer</li>
+<li>Tanium</li>
+</ul>
 </div>
-<a href="pages/projects.html" class="btn btn--outline">View All Projects →</a>
+<div>
+<h3>RMF and compliance</h3>
+<ul>
+<li>RMF (SP 800-37)</li>
+<li>NIST SP 800-53</li>
+<li>eMASS</li>
+<li>POA&amp;Ms</li>
+<li>Configuration docs</li>
+<li>Project management</li>
+</ul>
 </div>
-
-<div class="project-grid">
-
-<article class="card card--project fade-in">
-<div class="card__tag-row">
-<span class="tag tag--teal">Wireshark</span>
-<span class="tag tag--blue">TCP/IP</span>
-<span class="tag tag--red">Threat Analysis</span>
+<div>
+<h3>Systems</h3>
+<ul>
+<li>Windows 10 / 11</li>
+<li>Windows Server</li>
+<li>Active Directory</li>
+<li>Group Policy</li>
+<li>VMware virtualization</li>
+<li>Rocky Linux</li>
+</ul>
 </div>
-<h3 class="card__title">Network Protocol Analysis — Suspicious Traffic Investigation</h3>
-<p class="card__desc">Captured and analyzed 5,000+ packets on a lab network exhibiting unusual outbound connections. Identified port-scanning behavior, cleartext FTP credentials, and IRC-based C2 communication patterns.</p>
-<div class="card__meta">
-<span>Wireshark · tcpdump</span>
-<span>·</span>
-<span>Lab environment</span>
+<div>
+<h3>Build and automate</h3>
+<ul>
+<li>Image builds</li>
+<li>Patching and QA</li>
+<li>PXE imaging</li>
+<li>COTS software</li>
+<li>PowerShell, Python</li>
+<li>Power BI</li>
+</ul>
 </div>
-<a href="pages/projects.html#packet-analysis" class="card__link">Read case study →</a>
-</article>
-
-<article class="card card--project fade-in" style="transition-delay: 0.08s;">
-<div class="card__tag-row">
-<span class="tag tag--yellow">Nessus</span>
-<span class="tag tag--red">Critical CVEs</span>
-<span class="tag tag--green">Remediated</span>
-</div>
-<h3 class="card__title">Vulnerability Assessment &amp; Remediation — Enterprise Lab Scan</h3>
-<p class="card__desc">Ran a Nessus Professional scan across a 12-host simulated enterprise network. Identified 3 critical CVEs including unpatched SMB (EternalBlue-class) and default SNMP community strings. Produced full remediation plan.</p>
-<div class="card__meta">
-<span>Nessus · ACAS</span>
-<span>·</span>
-<span>CVSS scoring</span>
-</div>
-<a href="pages/projects.html#vuln-assessment" class="card__link">Read case study →</a>
-</article>
-
-<article class="card card--project fade-in" style="transition-delay: 0.16s;">
-<div class="card__tag-row">
-<span class="tag tag--teal">Python</span>
-<span class="tag tag--blue">Automation</span>
-<span class="tag tag--green">DoD RMF</span>
-</div>
-<h3 class="card__title">DoD RMF Compliance Automation — Python Toolset</h3>
-<p class="card__desc">Built a set of Python scripts to parse ACAS/Nessus CSV exports, score hosts by CVSS risk, and auto-generate Markdown Security Assessment Report (SAR) drafts — reducing report-writing time significantly.</p>
-<div class="card__meta">
-<span>Python · CSV · Markdown</span>
-<span>·</span>
-<span>EHS Technologies</span>
-</div>
-<a href="pages/scripts.html" class="card__link">View scripts →</a>
-</article>
-
 </div>
 </div>
 </section>
 
-<!-- ── CTA strip ──────────────────────────────────────────── -->
-<section style="padding-block: var(--space-16); background: var(--color-primary-bg); border-block: 1px solid var(--color-primary-border);">
-<div class="container" style="text-align: center;">
-<p class="font-mono" style="font-size: var(--text-xs); color: var(--color-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: var(--space-4);">// open to opportunities</p>
-<h2 style="font-family: var(--font-mono); font-size: var(--text-2xl); font-weight: 700; color: var(--color-text); margin-bottom: var(--space-6);">Looking for a security engineer with <span class="nowrap">hands-on</span> lab and DoD experience?</h2>
-<a href="pages/contact.html" class="btn btn--primary" style="margin: 0 auto; display: inline-flex;">
-Let's Talk
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-</a>
-</div>
-</section>
-
-<!-- ── Footer ─────────────────────────────────────────────── -->
-<footer class="footer">
+<section class="section section--alt" aria-labelledby="featured-projects">
 <div class="container">
-<div class="footer__inner">
-<p class="footer__copy">© 2027 Anthony Smith · Philadelphia / NJ area · <span class="text-primary">alspsu@gmail.com</span></p>
-<div class="footer__links">
-<a href="https://www.linkedin.com/in/anthony-smith-6a453a89" target="_blank" rel="noopener">LinkedIn</a>
+<div class="section-header">
+<p class="label">// case studies</p>
+<h2 class="section-header__title" id="featured-projects" data-linkable data-name="Featured projects">Projects</h2>
+<p class="section-header__desc">Three Python tools for the monthly continuous monitoring cycle: scans, STIGs and logs. The numbers come from sample data you can run yourself.</p>
+</div>
+
+<div class="features">
+
+<article class="card feature fade-in">
+<div class="figure">
+<p class="figure__line">Medium <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg><b class="visually-hidden">to</b> 3 days</p>
+<p class="figure__note">Nessus rating vs. actual deadline</p>
+</div>
+<h3 class="feature__title">Scan results to a ranked POA&amp;M</h3>
+<p class="feature__desc">Reads a Nessus or ACAS export, gives every finding a deadline under CISA's 2026 patch rule, and drafts the POA&amp;M.</p>
+<div class="tags"><span class="tag">ACAS / Nessus</span><span class="tag tag--green">BOD 26-04</span></div>
+<a href="pages/projects.html#scan-to-poam" class="link feature__link">Read the case study</a>
+</article>
+
+<article class="card feature fade-in">
+<div class="figure">
+<p class="figure__line">65% <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg><b class="visually-hidden">to</b> 13%</p>
+<p class="figure__note">CORA risk, old checklist vs. new</p>
+</div>
+<h3 class="feature__title">STIG progress between checklists</h3>
+<p class="feature__desc">Compares two STIG Viewer checklists: what got fixed, what slipped back, and which answers an assessor would return.</p>
+<div class="tags"><span class="tag">DISA STIG</span><span class="tag tag--green">CORA</span></div>
+<a href="pages/projects.html#stig-tracker" class="link feature__link">Read the case study</a>
+</article>
+
+<article class="card feature fade-in">
+<div class="figure">
+<p class="figure__line">44 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg><b class="visually-hidden">to</b> 5</p>
+<p class="figure__note">Log events in, alerts out</p>
+</div>
+<h3 class="feature__title">Log review without the noise</h3>
+<p class="feature__desc">Pulls password guessing, spraying, new accounts and new admin rights out of Windows and Linux logs, mapped to MITRE ATT&amp;CK.</p>
+<div class="tags"><span class="tag">Windows / Linux logs</span><span class="tag tag--green">ATT&amp;CK</span></div>
+<a href="pages/projects.html#log-review" class="link feature__link">Read the case study</a>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="cta" aria-labelledby="cta">
+<div class="container">
+<p class="label">// let's talk</p>
+<h2 id="cta">Need someone who knows scans, STIGs and POA&amp;Ms?</h2>
+<a href="pages/contact.html" class="btn btn--primary">Get in touch <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container footer__inner">
+<p>© <span data-year>2027</span> Anthony Smith · Philadelphia / NJ area · <a href="mailto:alspsu@gmail.com">alspsu@gmail.com</a></p>
+<nav class="footer__links" aria-label="Footer">
 <a href="pages/projects.html">Projects</a>
 <a href="pages/scripts.html">Scripts</a>
+<a href="pages/certifications.html">Certifications</a>
 <a href="pages/contact.html">Contact</a>
-</div>
-</div>
+<a href="https://github.com/asmith-sec">GitHub</a>
+<a href="https://www.linkedin.com/in/anthony-smith-6a453a89">LinkedIn</a>
+</nav>
 </div>
 </footer>
 
