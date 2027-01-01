@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no trackers.
 
 - **Locked down.** A strict content security policy allows no inline scripts, no inline styles and nothing from another site. Fonts are self-hosted.
 - **Accessible.** Every page passes axe (WCAG 2.2 AA plus best practices) in light and dark, and works from the keyboard.
-- **Fast.** Lighthouse gives every page 98 or better for performance and 100 for accessibility, best practices and SEO.
+- **Fast.** Google PageSpeed scored all five pages 100 for performance, accessibility, best practices and SEO on mobile (January 2027).
 - **Works without JavaScript.** Scripts add the theme switch, a command menu (`Ctrl K`) and copy buttons. The content doesn't depend on them.
 
 | Path | What's there |
