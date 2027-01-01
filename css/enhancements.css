@@ -1881,3 +1881,9 @@ li > .severity-badge {
    full AA contrast and "planned" is shown by a dashed outline and a softer icon. */
 .cert-card--planned { border-style: dashed; }
 .cert-card--planned .cert-card__top > div:first-child svg { opacity: 0.65; }
+
+/* v33: project grids never exceed their container. The base 300px column
+   minimum was wider than the 272px content box on 320px phones, so project
+   cards ran 4px off-screen and the page scrolled sideways. min() caps the
+   column at 100%; at 348px and wider the layout is unchanged. */
+.project-grid { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
